@@ -1,0 +1,20 @@
+path: C:/Users/Administrator/Desktop/picture
+train: images/train
+val: images/val
+nc: 15
+names:
+- marker_black
+- text_header
+- question_num
+- option_A_empty
+- option_B_empty
+- option_C_empty
+- option_D_empty
+- option_E_empty
+- filled_A
+- filled_B
+- filled_C
+- filled_D
+- filled_E
+- student_id_box
+- student_id_filled
